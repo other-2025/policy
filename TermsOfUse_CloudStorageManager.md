@@ -12,7 +12,7 @@
     <li><strong>Name / Legal Entity:</strong> Konstantinov Sergey</li>
     <li><strong>Status:</strong> Commercial Developer</li>
     <li><strong>Address:</strong> Lubertsi Gagarina 5/5</li>
-    <li><strong>Contact Email:</strong> <a href="mailto:other-2025@mail.ru">Mail</a></li>
+    <li><strong>Contact Email:</strong>other-2025@mail.ru</li>
 </ul>
 
 <h2>3. License and Intellectual Property</h2>
@@ -37,7 +37,7 @@
 <p>The App is provided on an "as is" and "as available" basis. The Developer makes no warranties regarding uninterrupted or error-free operation on all devices and shall not be liable for any direct or indirect damages resulting from the use or inability to use the App, to the fullest extent permitted by applicable law.</p>
 
 <h2>7. Privacy Policy</h2>
-<p>The collection and processing of the User's personal data are governed by a separate Privacy Policy, available at: <a href="https://github.com">Privacy Policy</a>.</p>
+<p>The collection and processing of the User's personal data are governed by a separate Privacy Policy, available at: https://github.com/other-2025/policy/blob/master/Policy_CloudStorageManage.md.</p>
 
 <h2>8. Changes to These Terms</h2>
 <p>The Developer reserves the right to modify or update these Terms at any time. The current version is always available at this URL. Continued use of the App after any changes constitutes the User's acceptance of the revised Terms.</p>
