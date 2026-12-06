@@ -12,7 +12,7 @@
     <li><strong>Name / Legal Entity:</strong> Konstantinov Sergey</li>
     <li><strong>Status:</strong> Commercial Developer</li>
     <li><strong>Address:</strong> Lubertsi Gagarina 5/5</li>
-    <li><strong>Contact Email:</strong> <a href="mailto:other-2025@mail.ru">other-2025@mail.ru</a></li>
+    <li><strong>Contact Email:</strong> <a href="mailto:other-2025@mail.ru">Mail</a></li>
 </ul>
 
 <h2>3. License and Intellectual Property</h2>
